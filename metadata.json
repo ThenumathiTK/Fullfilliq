@@ -1,0 +1,6 @@
+{
+  "name": "Fulfilliq",
+  "description": "Fulfilliq – Agentic Commerce, Customer Intelligence & Retention Platform. Keep Every Promise. Keep Every Customer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
